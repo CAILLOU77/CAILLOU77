@@ -2,50 +2,86 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brandon León · Python y QA</title>
-<meta name="description" content="Portafolio de Brandon León. Automatización con Python, pruebas de software, APIs y análisis de datos con SQL.">
-<link rel="stylesheet" href="estilo.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brandon León · Python y pruebas de software</title>
+<meta name="description" content="Portafolio de Brandon León. Prueba un panel de soporte, revisa marcadores de fútbol y compara proyecciones con SQL.">
+<meta name="theme-color" content="#faf7ed">
 <link rel="icon" href="marca.svg">
+<link rel="stylesheet" href="estilo.css">
 </head>
-<body>
-<nav aria-label="Principal"><a class="brand" href="#inicio"><img src="marca.svg" width="38" height="38" alt="">Brandon León</a><a href="#proyectos">Proyectos</a><a href="https://github.com/CAILLOU77">GitHub ↗</a></nav>
-<main id="inicio">
-<section class="intro">
-<div><small><i></i> Disponible para trabajo remoto</small>
-<h1>Python y pruebas<br>de <em>software.</em></h1>
-<p>Soy Brandon León. Desarrollo herramientas para revisar datos, automatizar reportes y detectar errores antes de que lleguen a los usuarios.</p>
-<a class="btn" href="tickets.html">Probar el panel <span>↗</span></a><a class="plain" href="#proyectos">Ver código ↓</a>
+<body id="inicio">
+<nav aria-label="Principal">
+  <a class="marca" href="#inicio"><img width="32" height="32" src="marca.svg" alt=""> Brandon León</a>
+  <a href="#proyectos">Proyectos</a><a href="#historial">Trayectoria</a>
+  <a href="https://github.com/CAILLOU77">GitHub ↗</a>
+</nav>
+<main>
+<h1><picture>
+  <source media="(max-width:600px)" srcset="costa-movil.svg">
+  <img src="costa.svg" alt="Brandon León · Python, QA y automatización" width="1200" height="420">
+</picture></h1>
+<div class="presentacion">
+  <div><p class="entrada">Me gusta el fútbol y me gusta encontrar errores. A veces las dos cosas coinciden.</p>
+  <p>En una tabla de partidos, un cero cambia la historia. Si se pierde, un empate puede parecer un partido pendiente. Ese detalle es el punto de partida de uno de mis proyectos en Python.</p></div>
+  <aside><b>Busco mi primera oportunidad remota</b><p>Pruebas de software, automatización y análisis de datos.</p><a href="#proyectos">Explorar proyectos ↓</a></aside>
 </div>
-<aside>
-<div class="line"><b>Calidad de datos</b><code>CSV / 01</code></div>
-<div class="chart"><div class="donut"><strong>10</strong>filas</div>
-<ul><li>Completas<b>5</b></li><li>Por revisar<b>2</b></li><li>Duplicadas<b>2</b></li><li>Vacías<b>1</b></li></ul></div>
-<div class="rule">¿Cómo distinguir un empate de un resultado pendiente?</div>
-<div class="example"><code>0 – 0</code><span>Conservar el empate</span></div>
-<div class="example"><code>1 – ?</code><span>Enviar a revisión</span></div>
-</aside>
-</section>
-<section id="proyectos"><small>01 / Portafolio</small><h2>Proyectos seleccionados</h2>
-<div class="grid">
-<article class="hero"><small>Python · SQLite · Playwright</small><h3>Mesa de ayuda</h3>
-<p>Doce solicitudes ficticias, un reporte de Excel y un panel. Filtra por prioridad alta y estado «En curso» para encontrar los dos tickets que requieren seguimiento.</p>
-<div><a href="tickets.html">Abrir demo ↗</a><a href="https://github.com/CAILLOU77/mesa-de-ayuda">Código</a><a href="https://github.com/CAILLOU77/mesa-de-ayuda/actions/workflows/pruebas.yml">Pruebas</a></div></article>
-<article><small>Python · unittest</small><h3>Marcador CSV</h3><p>Limpieza de archivos de fútbol. Conserva los ceros y los identificadores con ceros iniciales, separa filas incompletas y genera un resumen visual.</p>
-<div><a href="https://github.com/CAILLOU77/CAILLOU77/blob/main/qa/marcador-csv.md">Caso de QA ↗</a><a href="https://github.com/CAILLOU77/fanteam-player-lab/tree/main/marcador-csv">Código</a></div></article>
-<article><small>FastAPI · pytest</small><h3>Liga MX API</h3><p>Consultas de equipos y partidos. Las pruebas de la API verifican las respuestas para un equipo conocido y para un identificador inexistente.</p><div><a href="https://github.com/CAILLOU77/ligamx-api">Repositorio ↗</a><a href="https://github.com/CAILLOU77/ligamx-api/blob/main/tests/test_endpoints.py">Pruebas</a></div></article>
-<article><small>SQLite · Estadística</small><h3>FanTeam NBA</h3><p>Un error de +4 y otro de −4 se cancelan en el promedio. Esta consulta muestra cuánto se pierde de vista cuando solo se mide el sesgo.</p><div><a href="#analisis">Explorar resultados ↓</a><a href="https://github.com/CAILLOU77/Fanteam-nba/blob/main/evaluacion.sql">SQL</a></div></article>
-<article><small>JavaScript · Playwright</small><h3>Player Lab</h3><p>Importación de tablas y filtros por jugador, club y jornada. La interfaz mantiene separadas las proyecciones con reglas de puntuación distintas.</p><div><a href="https://github.com/CAILLOU77/fanteam-player-lab">Repositorio ↗</a><a href="https://github.com/CAILLOU77/fanteam-player-lab/blob/main/scrape-fplcopilot.mjs">Script</a></div></article>
-<article><small>Python · Caché</small><h3>Survivor Liga MX</h3><p>El bot procesa datos de partidos. Una prueba de regresión verifica que reordenar las claves de un diccionario no provoque un cálculo repetido.</p><div><a href="https://github.com/CAILLOU77/survivor-ligamx-bot">Repositorio ↗</a><a href="https://github.com/CAILLOU77/survivor-ligamx-bot/blob/main/tests/test_cache_robustez.py">Pruebas</a></div></article>
-</div></section>
-<section id="analisis"><small>02 / Ejemplo interactivo</small><h2>¿Cero o dato pendiente?</h2>
-<p>Compara el error absoluto medio de tres jugadores ficticios. Cambia el primer resultado del jugador C para ver qué pasa con el promedio.</p>
-<label><input type="checkbox" id="pendiente"> Marcar el cero de C como pendiente</label>
+<section id="proyectos">
+<div class="titulo"><h2>Proyectos</h2><span>01 — 06</span></div>
+<article class="principal" id="marcador">
+<div><small>01 &nbsp; / &nbsp; Python + CSV</small>
+<h3>¿Empate o partido pendiente?</h3>
+<p>En Marcador CSV, una fila incompleta pasa a revisión y un resultado de 0–0 se conserva. El programa también reconoce filas repetidas aunque tengan espacios extra.</p>
+<p>Prueba los cuatro ejemplos de la tabla. Elige dónde guardarías cada fila y compara tu decisión con la del programa.</p>
+<div class="links"><a href="https://github.com/CAILLOU77/fanteam-player-lab/tree/main/marcador-csv">Código en Python ↗</a><a href="https://github.com/CAILLOU77/CAILLOU77/blob/main/qa/marcador-csv.md">Caso de QA ↗</a></div></div>
+<div class="ficha">
+<div class="cab"><span>Revisión de marcadores</span><span id="paso">1 / 4</span></div>
+<div id="partido" aria-live="polite">
+  <div id="detalle"></div>
+  <div class="equipos"><b id="local"></b><strong id="goles"></strong><b id="visita"></b></div>
+</div>
+<div class="opciones"><button>Conservar</button><button>Revisar</button><button>Duplicada</button></div>
+<div id="respuesta" role="status">¿Qué harías con esta fila?</div>
+<button id="siguiente" disabled>Siguiente partido →</button>
+</div>
+</article>
+<article class="principal soporte"><div>
+<small>02 &nbsp; / &nbsp; Python + SQLite + Playwright</small>
+<h3>Mesa de ayuda</h3>
+<p>Un filtro dejaba la tabla vacía incluso después de limpiarlo. Lo detecté con Playwright y cambié el orden de las operaciones. Ahora se restablecen los campos antes de volver a dibujar la tabla.</p>
+<p>En el panel, selecciona prioridad alta y estado «En curso». Quedan dos tickets. Al limpiar los filtros vuelven los doce.</p>
+<div class="links"><a class="boton" href="tickets.html">Probar el panel ↗</a><a href="https://github.com/CAILLOU77/mesa-de-ayuda/commit/2e469862b78f2f5ce0cf0a3acd1f46d20cf66847">Ver corrección ↗</a></div>
+</div>
+<div class="pruebas"><h4>21 pruebas automatizadas</h4>
+<a href="https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/test_tickets.py"><b>11</b> Gestión de tickets <span>↗</span></a>
+<a href="https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/test_reportes.py"><b>05</b> Reportes de Excel y HTML <span>↗</span></a>
+<a href="https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py"><b>05</b> Navegación y filtros <span>↗</span></a>
+<a href="https://github.com/CAILLOU77/mesa-de-ayuda/actions/workflows/pruebas.yml">Historial de ejecuciones ↗</a>
+</div></article>
+<article class="principal" id="analisis">
+<div><small>03 &nbsp; / &nbsp; SQL + Estadística</small>
+<h3>El cero también cuenta</h3>
+<p>¿Qué tan cerca quedó una proyección de los puntos reales? En este ejemplo de básquetbol, reviso los errores de tres jugadores ficticios con una consulta en SQLite.</p>
+<p>El jugador C registró cero puntos cuando se esperaban seis. Marca la casilla para ver cuánto cambia el promedio si se omite ese partido.</p>
+<div class="links"><a href="https://github.com/CAILLOU77/Fanteam-nba/blob/main/evaluacion.sql">Ver consulta SQL ↗</a><a href="https://github.com/CAILLOU77/Fanteam-nba/blob/main/test_evaluacion.py">Ver pruebas ↗</a></div>
+</div><div class="analisis"><h4>Error absoluto medio</h4>
 <div id="barras" aria-live="polite"></div>
-<p id="explica"></p><a href="https://github.com/CAILLOU77/Fanteam-nba">Ver datos y consulta en SQLite ↗</a>
+<label><input type="checkbox" id="pendiente"> Marcar el cero de C como pendiente</label>
+<p id="explica"></p>
+</div></article>
+<article class="breve"><small>04</small><h3>Liga MX API</h3><p>Cómo probar con FastAPI que un equipo válido devuelve sus datos y uno inexistente devuelve un 404.</p><a href="https://github.com/CAILLOU77/ligamx-api">Ver la API ↗</a></article>
+<article class="breve"><small>05</small><h3>Player Lab</h3><p>Una tabla en JavaScript para comparar proyecciones de fútbol sin mezclar sistemas de puntuación.</p><a href="https://github.com/CAILLOU77/fanteam-player-lab">Ver el ejemplo ↗</a></article>
+<article class="breve"><small>06</small><h3>Survivor Liga MX</h3><p>Cómo evitar repetir un cálculo en Python cuando lo único que cambia es el orden de las claves de un diccionario.</p><a href="https://github.com/CAILLOU77/survivor-ligamx-bot">Ver la prueba ↗</a></article>
+</section>
+<section id="historial">
+<div class="titulo"><h2>En GitHub</h2><a href="https://github.com/CAILLOU77?tab=achievements">Ver insignias ↗</a></div>
+<div class="logros">
+<div><h3><a href="https://github.com/CAILLOU77?achievement=pull-shark&amp;tab=achievements">Pull Shark ×2</a></h3><p>GitHub registró mi solicitud de cambios número 16 integrada en <a href="https://github.com/CAILLOU77/survivor-ligamx-bot/pull/26">Survivor Liga MX</a>.</p></div>
+<div><h3><a href="https://github.com/CAILLOU77?achievement=pair-extraordinaire&amp;tab=achievements">Pair Extraordinaire</a></h3><p>Por contribuir en coautoría con Kiro, un asistente de programación, a <a href="https://github.com/CAILLOU77/survivor-ligamx-bot/pull/7">un cambio del bot</a>.</p></div>
+</div>
 </section>
 </main>
-<footer>Brandon León<a href="https://github.com/CAILLOU77">github.com/CAILLOU77 ↗</a></footer>
+<footer><a href="#inicio">Brandon León ↑</a><a href="https://github.com/CAILLOU77">@CAILLOU77 ↗</a></footer>
 <script src="analisis.js"></script>
+<script src="partidos.js"></script>
 </body>
 </html>

@@ -10,6 +10,16 @@ with sync_playwright() as pw:
         pagina.goto(inicio)
         assert pagina.evaluate("document.documentElement.scrollWidth <= innerWidth"), ancho
         expect(pagina.locator("article")).to_have_count(6)
+        expect(pagina.get_by_role("heading", level=1)).to_be_visible()
+        assert pagina.locator("h1 img").evaluate("foto => foto.naturalWidth > 0")
+        for paso, opcion in enumerate(("Conservar", "Revisar", "Duplicada", "Revisar"), 1):
+            expect(pagina.locator("#paso")).to_have_text(f"{paso} / 4")
+            pagina.get_by_role("button", name=opcion, exact=True).click()
+            expect(pagina.locator("#respuesta")).to_contain_text("Correcto.")
+            assert pagina.evaluate("document.documentElement.scrollWidth <= innerWidth"), ancho
+            pagina.locator("#siguiente").click()
+        expect(pagina.locator("#paso")).to_have_text("1 / 4")
+        expect(pagina.locator("#siguiente")).to_be_disabled()
         resultado = pagina.locator("#barras code").last
         expect(resultado).to_have_text("3.50 pts · 2 casos")
         pagina.get_by_role("checkbox").check()
@@ -21,6 +31,7 @@ with sync_playwright() as pw:
         expect(pagina.get_by_role("status")).to_have_text("2 de 12 tickets")
         pagina.get_by_role("button", name="Limpiar filtros").click()
         expect(pagina.get_by_role("status")).to_have_text("12 de 12 tickets")
+        assert pagina.evaluate("document.documentElement.scrollWidth <= innerWidth"), ancho
         pagina.close()
         print(f"OK · {ancho} px")
     navegador.close()
