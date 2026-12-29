@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 236">
+<rect width="460" height="236" fill="#10354a" rx="8"/>
+<circle cx="374" cy="64" r="43" fill="#ff885b"/>
+<path fill="#21727a" d="M0 196Q95 160 205 195T460 178V236H0"/>
+<path fill="#0b253c" d="M0 220Q110 186 210 217T460 205V236H0"/>
+<g transform="rotate(8 350 120)">
+<path fill="#f5b376" d="M296 45H394L413 184H279Z"/>
+<path fill="#ffebbf" d="M296 45H390L384 184H279Z"/>
+<path stroke="#a55839" stroke-width="4" d="M294 57H391"/>
+<circle cx="337" cy="116" r="34" fill="#c45330"/>
+<ellipse cx="337" cy="116" rx="14" ry="24" transform="rotate(34 337 116)" fill="#603627"/>
+<path fill="none" stroke="#f8c493" stroke-width="3" d="M350 96Q325 110 337 117T324 136"/>
+</g>
+<g fill="#ffebc8" font-family="monospace" font-size="16"><text x="31" y="48">CAF-01  /  250 g</text>
+<text x="30" y="129" font-family="Georgia,serif" font-size="73">8 → 5</text>
+<text x="32" y="167" fill="#ffab7c">−3   /   MÍN. 5</text></g></svg>

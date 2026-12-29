@@ -119,3 +119,25 @@ input{width:19px;height:19px;accent-color:var(--mar);flex-shrink:0}
 .presentacion p:not(.entrada),.principal p:not(.entrada){color:#203e50}
 @media(max-width:940px){.presentacion,.principal{padding:28px 4%}}
 @media(max-width:480px){.ficha{margin-right:3px}.opciones button{font-size:12px}.equipos{font-size:13px}.equipos strong{font-size:22px}.pruebas a{gap:12px}.analisis{padding:14px}#historial h2{font-size:30px}}
+
+nav{flex-wrap:wrap;gap:14px}
+#tema{background:transparent;color:var(--mar);border:1px solid currentColor;border-radius:24px;padding:7px 14px}
+#bahia{background:#f7d5ae}
+#bahia img{max-width:100%;height:auto;display:block}
+.noche{--papel:#0a2032;--azul:#ffedcf;--rojo:#ff9c76;--linea:#406174;--mar:#9ad8d6;color-scheme:dark}
+.noche :is(.presentacion,#analisis,#marcador,#historial){background:#102e45}
+.noche :is(.soporte,#bahia,.analisis){background:#183e51}
+.noche :is(p:not(.entrada),.presentacion p:not(.entrada),.principal p:not(.entrada)){color:#f7e7d3}
+.noche :is(button,.boton,.ficha){background:#082336}
+.noche .boton{background:#ffb58a;color:#10273b}
+.noche .metric span{background:#0b2637}
+.noche .metric b{background:#73c1cb}
+.noche .metric:last-child b{background:#fc966c}
+.noche .opciones button[aria-pressed=true],.noche .opciones button:hover{background:#ffe6b7;color:#092039}
+.noche .ficha{box-shadow:4px 4px #468797}
+.noche h1 img{filter:brightness(.85)}
+@media(max-width:780px){nav{gap:10px;justify-content:space-between}nav .marca{width:auto;margin-right:auto}nav a[href="#historial"],nav a[href="#proyectos"]{display:none}nav a{font-size:14px}}
+@media(max-width:425px){nav .marca{font-size:17px}nav .marca img{display:none}#tema{padding:6px 9px}nav{gap:7px}}
+#jugador{font:inherit;padding:5px 12px;border-radius:4px}
+#detalleNBA{font-size:15px;line-height:1.8;margin-top:14px;border-top:1px solid var(--linea);padding-top:8px}
+#bahia a{min-width:0}

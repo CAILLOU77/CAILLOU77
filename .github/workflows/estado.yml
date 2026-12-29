@@ -1,0 +1,20 @@
+name: Disponibilidad del portafolio
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 15 * * *"
+permissions:
+  contents: read
+jobs:
+  paginas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python qa/monitor.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: estado
+          path: estado.json
+          retention-days: 14

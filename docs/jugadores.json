@@ -1,0 +1,56 @@
+[
+  {
+    "jornada": 1,
+    "jugador": "A",
+    "proyeccion": 30.0,
+    "real": 34.0
+  },
+  {
+    "jornada": 1,
+    "jugador": "B",
+    "proyeccion": 24.0,
+    "real": 23.0
+  },
+  {
+    "jornada": 1,
+    "jugador": "C",
+    "proyeccion": 6.0,
+    "real": 0.0
+  },
+  {
+    "jornada": 2,
+    "jugador": "A",
+    "proyeccion": 28.0,
+    "real": 24.0
+  },
+  {
+    "jornada": 2,
+    "jugador": "B",
+    "proyeccion": 25.0,
+    "real": null
+  },
+  {
+    "jornada": 2,
+    "jugador": "C",
+    "proyeccion": 12.0,
+    "real": 13.0
+  },
+  {
+    "jornada": 3,
+    "jugador": "A",
+    "proyeccion": 31.0,
+    "real": 31.0
+  },
+  {
+    "jornada": 3,
+    "jugador": "B",
+    "proyeccion": 28.0,
+    "real": 29.0
+  },
+  {
+    "jornada": 3,
+    "jugador": "C",
+    "proyeccion": 14.0,
+    "real": null
+  }
+]
