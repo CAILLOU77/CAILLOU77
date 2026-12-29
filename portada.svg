@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-labelledby="title">
+<title id="title">Brandon León · Python, QA y automatización</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102436"/><stop offset="1" stop-color="#153e4b"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#65caba" opacity=".32"/></pattern></defs>
+<rect width="1080" height="250" rx="23" fill="url(#bg)"/>
+<rect x="625" y="10" width="440" height="230" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif">
+<text x="52" y="61" font-size="19" letter-spacing="4" font-weight="bold" fill="#87eed0">PORTAFOLIO</text>
+<text x="48" y="141" fill="white" font-weight="bold" font-size="72" letter-spacing="-2">Brandon León</text>
+<text x="52" y="199" fill="#ddedee" font-size="32">Python · QA · Automatización</text></g>
+<g fill="none" stroke="#87eed0" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M789 64l-64 61 64 61m154-122 64 61-64 61" opacity=".55"/><path d="m814 124 35 36 72-78"/></g>
+</svg>

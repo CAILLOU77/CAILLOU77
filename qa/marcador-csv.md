@@ -1,6 +1,6 @@
 # Caso de QA · Marcador CSV
 
-[Proyecto](https://github.com/CAILLOU77/fanteam-player-lab/tree/portafolio/marcador-csv/marcador-csv) · [Datos ficticios](https://github.com/CAILLOU77/fanteam-player-lab/blob/portafolio/marcador-csv/marcador-csv/ejemplos/partidos.csv) · [Pruebas en Python](https://github.com/CAILLOU77/fanteam-player-lab/blob/portafolio/marcador-csv/marcador-csv/test_limpiar.py)
+[Proyecto](https://github.com/CAILLOU77/fanteam-player-lab/tree/main/marcador-csv) · [Datos ficticios](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/marcador-csv/ejemplos/partidos.csv) · [Pruebas en Python](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/marcador-csv/test_limpiar.py)
 
 Si se rellenan las celdas vacías con ceros, un partido sin resultado puede terminar contado como empate. La regla que se prueba es conservar el valor `0` y separar cualquier registro incompleto para revisarlo.
 
@@ -23,7 +23,7 @@ Las 10 filas de entrada quedan explicadas por 5 completas, 2 pendientes, 2 dupli
 Se necesitan Git y Python 3.9 o posterior. No se requieren paquetes externos.
 
 ```sh
-git clone --single-branch --branch portafolio/marcador-csv https://github.com/CAILLOU77/fanteam-player-lab.git
+git clone https://github.com/CAILLOU77/fanteam-player-lab.git
 cd fanteam-player-lab/marcador-csv
 python3 -m unittest -v
 python3 limpiar.py ejemplos/partidos.csv salida
