@@ -1,5 +1,7 @@
 name: Disponibilidad del portafolio
 on:
+  push:
+    paths: ["qa/monitor.py", ".github/workflows/estado.yml"]
   workflow_dispatch:
   schedule:
     - cron: "23 15 * * *"

@@ -1,8 +1,15 @@
 [![Brandon León · Python, QA y automatización](docs/costa.svg)](https://caillou77.github.io/CAILLOU77/)
 
-**[Visitar el portafolio](https://caillou77.github.io/CAILLOU77/)** &nbsp; · &nbsp; [Probar el panel](https://caillou77.github.io/CAILLOU77/tickets.html) &nbsp; · &nbsp; [Revisar marcadores](https://caillou77.github.io/CAILLOU77/#marcador)
+**[Visitar el portafolio](https://caillou77.github.io/CAILLOU77/)** &nbsp; · &nbsp; [Panel de soporte](https://caillou77.github.io/CAILLOU77/tickets.html) &nbsp; · &nbsp; [Revisar marcadores](https://caillou77.github.io/CAILLOU77/#marcador)
 
 Soy Brandon. Busco mi primera oportunidad remota en **pruebas de software o desarrollo con Python**. Me gusta investigar por qué fallan las cosas, desde una tabla que se queda en blanco hasta un partido que desaparece de las estadísticas.
+
+[![Inventario Bahía · Python, SQLite y Excel](perfil/bahia.svg)](https://caillou77.github.io/CAILLOU77/bahia/)
+
+**[La última bolsa de café](https://caillou77.github.io/CAILLOU77/bahia/)**  
+Dos cajas intentan vender la última unidad. Una prueba abre dos conexiones a SQLite y comprueba que solo se registre una venta. En la demo puedes probar el aviso de reposición y descargar los movimientos.
+
+[Código y captura](https://github.com/CAILLOU77/inventario-bahia) · [Reporte de Excel](https://github.com/CAILLOU77/inventario-bahia/raw/refs/heads/main/corte.xlsx) · [Prueba de concurrencia](https://github.com/CAILLOU77/inventario-bahia/blob/main/test_bahia.py)
 
 [![Mesa de ayuda · Python, SQLite y Playwright · 24 pruebas](perfil/soporte.svg)](https://caillou77.github.io/CAILLOU77/tickets.html)
 
@@ -26,6 +33,8 @@ Al excluir un cero, el error medio del jugador C baja de 3.50 a 1 punto. El ejem
 [Consulta en SQLite](https://github.com/CAILLOU77/Fanteam-nba/blob/main/evaluacion.sql) · [Casos límite](https://github.com/CAILLOU77/Fanteam-nba/blob/main/test_evaluacion.py)
 
 ## Del código a la prueba
+
+[Laboratorio de QA](qa/README.md) · [Pruebas del portafolio](https://github.com/CAILLOU77/CAILLOU77/actions/workflows/portafolio.yml) · [English portfolio](https://caillou77.github.io/CAILLOU77/en.html)
 
 - **[Liga MX API](https://github.com/CAILLOU77/ligamx-api)** · [Cómo compruebo la edad de un jugador antes y después de su cumpleaños](https://github.com/CAILLOU77/ligamx-api/pull/12).
 - **[Player Lab](https://github.com/CAILLOU77/fanteam-player-lab)** · [Cómo convierto una tabla web en JSON con Playwright](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/scrape-fplcopilot.mjs).
