@@ -1,19 +1,29 @@
 [![Brandon León · Python, QA y automatización](docs/costa.svg)](https://caillou77.github.io/CAILLOU77/)
 
-**[Abrir mi portafolio](https://caillou77.github.io/CAILLOU77/)** &nbsp; · &nbsp; [Probar el panel de soporte](https://caillou77.github.io/CAILLOU77/tickets.html) &nbsp; · &nbsp; [Revisar un marcador](https://caillou77.github.io/CAILLOU77/#marcador)
+**[Visitar el portafolio](https://caillou77.github.io/CAILLOU77/)** &nbsp; · &nbsp; [Probar el panel](https://caillou77.github.io/CAILLOU77/tickets.html) &nbsp; · &nbsp; [Revisar marcadores](https://caillou77.github.io/CAILLOU77/#marcador)
 
-Soy Brandon. Busco mi primera oportunidad remota en **pruebas de software o desarrollo con Python**. Me gusta trabajar con datos deportivos porque hasta un detalle pequeño cambia el resultado. Un cero que desaparece, por ejemplo, convierte un empate en un partido pendiente.
+Soy Brandon. Busco mi primera oportunidad remota en **pruebas de software o desarrollo con Python**. Me gusta investigar por qué fallan las cosas, desde una tabla que se queda en blanco hasta un partido que desaparece de las estadísticas.
 
-## Tres proyectos para probar
+[![Mesa de ayuda · Python, SQLite y Playwright · 24 pruebas](perfil/soporte.svg)](https://caillou77.github.io/CAILLOU77/tickets.html)
 
-**[Marcador CSV](https://github.com/CAILLOU77/fanteam-player-lab/tree/main/marcador-csv)** · Python y calidad de datos  
-¿Qué harías con una fila que tiene un gol local y ningún dato del visitante? [Prueba cuatro casos](https://caillou77.github.io/CAILLOU77/#marcador) y revisa las [ocho pruebas automatizadas](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/marcador-csv/test_limpiar.py).
+**[Descargar solo los tickets que necesitan seguimiento](https://caillou77.github.io/CAILLOU77/tickets.html)**  
+Filtra por prioridad alta y estado «En curso». El archivo CSV debe contener solo los tickets 4 y 10. Una prueba de navegador abre la descarga y comprueba esos identificadores.
 
-**[Mesa de ayuda](https://github.com/CAILLOU77/mesa-de-ayuda)** · SQLite, Excel y Playwright  
-Al limpiar los filtros, la tabla se quedaba vacía. [Esta corrección](https://github.com/CAILLOU77/mesa-de-ayuda/commit/2e469862b78f2f5ce0cf0a3acd1f46d20cf66847) restablece los campos antes de recalcular las filas. Puedes [probarlo en el navegador](https://caillou77.github.io/CAILLOU77/tickets.html) y consultar [las ejecuciones de las 21 pruebas](https://github.com/CAILLOU77/mesa-de-ayuda/actions/workflows/pruebas.yml).
+[Repositorio](https://github.com/CAILLOU77/mesa-de-ayuda) · [Pruebas de descarga](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py) · [Corrección de filtros](https://github.com/CAILLOU77/mesa-de-ayuda/commit/2e469862b78f2f5ce0cf0a3acd1f46d20cf66847)
 
-**[FanTeam NBA](https://github.com/CAILLOU77/Fanteam-nba)** · SQL y análisis de datos  
-[Compara dos escenarios](https://caillou77.github.io/CAILLOU77/#analisis) con los mismos datos ficticios. Al excluir un cero, el error medio del jugador C baja de 3.50 a 1 punto.
+[![Marcador CSV · Python y datos de partidos](perfil/datos.svg)](https://caillou77.github.io/CAILLOU77/#marcador)
+
+**[¿Empate o partido pendiente?](https://caillou77.github.io/CAILLOU77/#marcador)**  
+Un 0–0 se conserva. Si falta un marcador, la fila pasa a revisión. Prueba cuatro decisiones con datos ficticios y compáralas con las reglas del programa.
+
+[Herramienta en Python](https://github.com/CAILLOU77/fanteam-player-lab/tree/main/marcador-csv) · [Caso de QA](https://github.com/CAILLOU77/CAILLOU77/blob/main/qa/marcador-csv.md) · [Ocho pruebas](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/marcador-csv/test_limpiar.py)
+
+[![FanTeam NBA · SQL y error absoluto medio](perfil/nba.svg)](https://caillou77.github.io/CAILLOU77/#analisis)
+
+**[El cero también cuenta](https://caillou77.github.io/CAILLOU77/#analisis)**  
+Al excluir un cero, el error medio del jugador C baja de 3.50 a 1 punto. El ejemplo interactivo muestra cómo cambió el promedio sin que mejorara la proyección.
+
+[Consulta en SQLite](https://github.com/CAILLOU77/Fanteam-nba/blob/main/evaluacion.sql) · [Casos límite](https://github.com/CAILLOU77/Fanteam-nba/blob/main/test_evaluacion.py)
 
 ## Del código a la prueba
 

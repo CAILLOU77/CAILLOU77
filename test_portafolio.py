@@ -1,4 +1,5 @@
 """Pruebas de la web estática. Ejecutar con python test_portafolio.py."""
+import csv
 from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
 
@@ -29,6 +30,10 @@ with sync_playwright() as pw:
         pagina.get_by_label("Prioridad").select_option(label="Alta")
         pagina.get_by_label("Estado", exact=True).select_option(label="En curso")
         expect(pagina.get_by_role("status")).to_have_text("2 de 12 tickets")
+        with pagina.expect_download() as descarga:
+            pagina.get_by_role("button", name="Descargar selección CSV").click()
+        with descarga.value.path().open(encoding="utf-8-sig", newline="") as archivo:
+            assert [fila["ID"] for fila in csv.DictReader(archivo)] == ["4", "10"]
         pagina.get_by_role("button", name="Limpiar filtros").click()
         expect(pagina.get_by_role("status")).to_have_text("12 de 12 tickets")
         assert pagina.evaluate("document.documentElement.scrollWidth <= innerWidth"), ancho

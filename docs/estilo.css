@@ -1,4 +1,4 @@
-:root{--papel:#fbf8ef;--azul:#112f46;--rojo:#ac3b20;--linea:#c8ccc4;--mar:#145368}
+:root{--papel:#fae4cd;--azul:#112f46;--rojo:#ac3b20;--linea:#cda88e;--mar:#145368}
 *{box-sizing:border-box}
 body{margin:0;background:var(--papel);color:var(--azul);font:17px/1.58 'Avenir Next','Segoe UI',Arial,sans-serif}
 nav,main,footer{width:min(1180px,92%);margin:auto}
@@ -11,7 +11,7 @@ nav a,footer a,.links a,.breve a,.titulo a,.pruebas a{text-decoration:none;font-
 h1,h2,h3,h4,p{margin:0}
 h1 img,picture{width:100%;height:auto;display:block}
 .presentacion,.principal,.logros{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
-.presentacion{padding:50px 3%;grid-template-columns:1.5fr 1fr}
+.presentacion{padding:42px 4%;grid-template-columns:1.5fr 1fr}
 .entrada,h2,h3,h4{font:normal 36px/1.12 Georgia,'Times New Roman',serif;letter-spacing:-.034em;text-wrap:balance}
 .entrada{font-size:clamp(26px,2.55vw,36px)}
 p:not(.entrada){color:#344e5b;margin:15px 0}
@@ -23,7 +23,7 @@ aside p:not(.entrada){margin:6px 0 10px}
 h2{font-size:clamp(36px,4vw,55px)}
 small,.titulo span,.cab,#detalle{font:600 13px/1.5 'Courier New',monospace;letter-spacing:.08em;color:var(--rojo);text-transform:uppercase}
 .principal,.breve,.pruebas a{border-top:1px solid var(--linea)}
-.principal{padding:44px 3%}
+.principal{padding:42px 4%}
 .principal h3{margin-top:10px;font-size:clamp(31px,3.2vw,44px)}
 .links{flex-wrap:wrap;gap:10px 22px;margin-top:24px}
 .links a:not(.boton),.breve a,.titulo a{border-bottom:1px solid currentColor}
@@ -44,7 +44,7 @@ h4{font-size:27px;margin-bottom:18px}
 .pruebas a{padding:12px 0}
 .pruebas a span{margin-left:auto}
 .pruebas a b{font:italic 28px Georgia;color:var(--rojo)}
-.analisis{background:#edece1;padding:25px}
+.analisis{background:#ffedcf;padding:25px}
 .metric{gap:12px;margin:10px 0;font-weight:bold}
 .metric span{background:#d7dbcd;flex:1}
 .metric b{display:block;background:#23617a;height:17px}
@@ -101,3 +101,21 @@ input{width:19px;height:19px;accent-color:var(--mar);flex-shrink:0}
  .equipos strong{font-size:22px}
  .opciones button{font-size:12px}
 }
+
+/* Tonos de la ilustración costera */
+.presentacion{background:#ffedce;border-bottom:6px solid #ef835b}
+#marcador{background:#fff1d6}
+.soporte{background:#f9c5a6}
+#analisis{background:#ffebc9}
+.analisis{background:#ffdfb5;border-left:3px solid var(--rojo)}
+.pruebas a{border-color:#cf8f6d}
+#historial{background:#112f46;color:#fff0d8;border-top:6px solid #ef835b}
+#historial .titulo{border:0;padding-inline:4%}
+#historial .logros{padding-inline:4%}
+#historial p:not(.entrada){color:#f6e8d7}
+#historial a{color:#ffcc97}
+#historial a:hover{color:#fff}
+#historial .titulo a{white-space:nowrap}
+.presentacion p:not(.entrada),.principal p:not(.entrada){color:#203e50}
+@media(max-width:940px){.presentacion,.principal{padding:28px 4%}}
+@media(max-width:480px){.ficha{margin-right:3px}.opciones button{font-size:12px}.equipos{font-size:13px}.equipos strong{font-size:22px}.pruebas a{gap:12px}.analisis{padding:14px}#historial h2{font-size:30px}}
