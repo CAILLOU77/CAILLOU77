@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brandon León · Python y QA</title>
+<meta name="description" content="Portafolio de Brandon León. Automatización con Python, pruebas de software, APIs y análisis de datos con SQL.">
+<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="marca.svg">
+</head>
+<body>
+<nav aria-label="Principal"><a class="brand" href="#inicio"><img src="marca.svg" width="38" height="38" alt="">Brandon León</a><a href="#proyectos">Proyectos</a><a href="https://github.com/CAILLOU77">GitHub ↗</a></nav>
+<main id="inicio">
+<section class="intro">
+<div><small><i></i> Disponible para trabajo remoto</small>
+<h1>Python y pruebas<br>de <em>software.</em></h1>
+<p>Soy Brandon León. Desarrollo herramientas para revisar datos, automatizar reportes y detectar errores antes de que lleguen a los usuarios.</p>
+<a class="btn" href="tickets.html">Probar el panel <span>↗</span></a><a class="plain" href="#proyectos">Ver código ↓</a>
+</div>
+<aside>
+<div class="line"><b>Calidad de datos</b><code>CSV / 01</code></div>
+<div class="chart"><div class="donut"><strong>10</strong>filas</div>
+<ul><li>Completas<b>5</b></li><li>Por revisar<b>2</b></li><li>Duplicadas<b>2</b></li><li>Vacías<b>1</b></li></ul></div>
+<div class="rule">¿Cómo distinguir un empate de un resultado pendiente?</div>
+<div class="example"><code>0 – 0</code><span>Conservar el empate</span></div>
+<div class="example"><code>1 – ?</code><span>Enviar a revisión</span></div>
+</aside>
+</section>
+<section id="proyectos"><small>01 / Portafolio</small><h2>Proyectos seleccionados</h2>
+<div class="grid">
+<article class="hero"><small>Python · SQLite · Playwright</small><h3>Mesa de ayuda</h3>
+<p>Doce solicitudes ficticias, un reporte de Excel y un panel. Filtra por prioridad alta y estado «En curso» para encontrar los dos tickets que requieren seguimiento.</p>
+<div><a href="tickets.html">Abrir demo ↗</a><a href="https://github.com/CAILLOU77/mesa-de-ayuda">Código</a><a href="https://github.com/CAILLOU77/mesa-de-ayuda/actions/workflows/pruebas.yml">Pruebas</a></div></article>
+<article><small>Python · unittest</small><h3>Marcador CSV</h3><p>Limpieza de archivos de fútbol. Conserva los ceros y los identificadores con ceros iniciales, separa filas incompletas y genera un resumen visual.</p>
+<div><a href="https://github.com/CAILLOU77/CAILLOU77/blob/main/qa/marcador-csv.md">Caso de QA ↗</a><a href="https://github.com/CAILLOU77/fanteam-player-lab/tree/main/marcador-csv">Código</a></div></article>
+<article><small>FastAPI · pytest</small><h3>Liga MX API</h3><p>Consultas de equipos y partidos. Las pruebas de la API verifican las respuestas para un equipo conocido y para un identificador inexistente.</p><div><a href="https://github.com/CAILLOU77/ligamx-api">Repositorio ↗</a><a href="https://github.com/CAILLOU77/ligamx-api/blob/main/tests/test_endpoints.py">Pruebas</a></div></article>
+<article><small>SQLite · Estadística</small><h3>FanTeam NBA</h3><p>Un error de +4 y otro de −4 se cancelan en el promedio. Esta consulta muestra cuánto se pierde de vista cuando solo se mide el sesgo.</p><div><a href="#analisis">Explorar resultados ↓</a><a href="https://github.com/CAILLOU77/Fanteam-nba/blob/main/evaluacion.sql">SQL</a></div></article>
+<article><small>JavaScript · Playwright</small><h3>Player Lab</h3><p>Importación de tablas y filtros por jugador, club y jornada. La interfaz mantiene separadas las proyecciones con reglas de puntuación distintas.</p><div><a href="https://github.com/CAILLOU77/fanteam-player-lab">Repositorio ↗</a><a href="https://github.com/CAILLOU77/fanteam-player-lab/blob/main/scrape-fplcopilot.mjs">Script</a></div></article>
+<article><small>Python · Caché</small><h3>Survivor Liga MX</h3><p>El bot procesa datos de partidos. Una prueba de regresión verifica que reordenar las claves de un diccionario no provoque un cálculo repetido.</p><div><a href="https://github.com/CAILLOU77/survivor-ligamx-bot">Repositorio ↗</a><a href="https://github.com/CAILLOU77/survivor-ligamx-bot/blob/main/tests/test_cache_robustez.py">Pruebas</a></div></article>
+</div></section>
+<section id="analisis"><small>02 / Ejemplo interactivo</small><h2>¿Cero o dato pendiente?</h2>
+<p>Compara el error absoluto medio de tres jugadores ficticios. Cambia el primer resultado del jugador C para ver qué pasa con el promedio.</p>
+<label><input type="checkbox" id="pendiente"> Marcar el cero de C como pendiente</label>
+<div id="barras" aria-live="polite"></div>
+<p id="explica"></p><a href="https://github.com/CAILLOU77/Fanteam-nba">Ver datos y consulta en SQLite ↗</a>
+</section>
+</main>
+<footer>Brandon León<a href="https://github.com/CAILLOU77">github.com/CAILLOU77 ↗</a></footer>
+<script src="analisis.js"></script>
+</body>
+</html>
