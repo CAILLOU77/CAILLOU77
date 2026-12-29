@@ -6,11 +6,11 @@ Busco mi primera oportunidad remota en QA o desarrollo con Python. En mis proyec
 
 ## Proyectos destacados
 
-### [Mesa de ayuda](https://github.com/CAILLOU77/mesa-de-ayuda) · Python y SQLite
+### [Mesa de ayuda](https://github.com/CAILLOU77/mesa-de-ayuda) · Python, SQLite y Playwright
 
-Aplicación de terminal para priorizar tickets de soporte, documentar cada cambio y reabrir casos. Si falla la escritura del historial, la base de datos revierte el cambio de estado. Una de las 11 pruebas simula ese fallo.
+Registro de tickets con historial de cambios, reporte de Excel y panel interactivo. La demo usa 12 solicitudes ficticias para comprobar que los filtros del navegador coincidan con el resumen de Excel.
 
-[Probar la aplicación](https://github.com/CAILLOU77/mesa-de-ayuda#probar-en-macos-o-linux) · [Revisar las pruebas](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/test_tickets.py)
+[Probar la aplicación](https://github.com/CAILLOU77/mesa-de-ayuda#probar-en-macos-o-linux) · [Generación de Excel](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/reportes.py) · [Pruebas de navegador](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py)
 
 ### [Marcador CSV](https://github.com/CAILLOU77/fanteam-player-lab/tree/portafolio/marcador-csv/marcador-csv) · Calidad de datos
 
