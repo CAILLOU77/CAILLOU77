@@ -36,6 +36,7 @@ Al excluir un cero, el error medio del jugador C baja de 3.50 a 1 punto. El ejem
 
 [Laboratorio de QA](qa/README.md) · [Pruebas del portafolio](https://github.com/CAILLOU77/CAILLOU77/actions/workflows/portafolio.yml) · [English portfolio](https://caillou77.github.io/CAILLOU77/en.html)
 
+- **[FanTeam Season Lab](https://github.com/survivor-ligamx/fanteam-season-lab)** · El comparador de Premier League abría sin errores, pero solo mostraba 31 de 609 jugadores. [Cómo reproduje el fallo y probé la recuperación](qa/premier.md) · [Comparar a Haaland y Watkins](https://survivor-ligamx.github.io/fanteam-season-lab/premier-player-lab.html?players=4700673,4700834&gw=1).
 - **[Liga MX API](https://github.com/CAILLOU77/ligamx-api)** · [Cómo compruebo la edad de un jugador antes y después de su cumpleaños](https://github.com/CAILLOU77/ligamx-api/pull/12).
 - **[Player Lab](https://github.com/CAILLOU77/fanteam-player-lab)** · [Cómo convierto una tabla web en JSON con Playwright](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/scrape-fplcopilot.mjs).
 - **[Survivor Liga MX](https://github.com/CAILLOU77/survivor-ligamx-bot)** · [Cómo evito repetir cálculos cuando cambia el orden de las claves](https://github.com/CAILLOU77/survivor-ligamx-bot/blob/main/tests/test_cache_robustez.py).

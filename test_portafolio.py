@@ -10,7 +10,10 @@ with sync_playwright() as pw:
         pagina = navegador.new_page(viewport={"width": ancho, "height": 850})
         pagina.goto(inicio)
         assert pagina.evaluate("document.documentElement.scrollWidth <= innerWidth"), ancho
-        expect(pagina.locator("article")).to_have_count(7)
+        expect(pagina.locator("article")).to_have_count(8)
+        expect(pagina.locator("#premier > a")).to_have_attribute(
+            "href", "https://survivor-ligamx.github.io/fanteam-season-lab/premier-player-lab.html?players=4700673,4700834&gw=1"
+        )
         expect(pagina.get_by_role("heading", level=1)).to_be_visible()
         assert pagina.locator("h1 img").evaluate("foto => foto.naturalWidth > 0")
         for paso, opcion in enumerate(("Conservar", "Revisar", "Duplicada", "Revisar"), 1):
