@@ -8,8 +8,17 @@
 | [CSV-01](marcador-csv.md) | Comparar 0–0 con una fila sin resultado | El empate se conserva y el partido incompleto pasa a revisión. |
 | [SOP-01](../test_portafolio.py) | Alta + En curso, descargar, limpiar | El CSV contiene 4 y 10. Vuelven las 12 filas. |
 | [NBA-01](recorrido.py) | Elegir C y revisar las tres jornadas | Sesgo de −2.50 con una jornada pendiente. |
+| [NBA-02](test_detalle_nba.py) | Repetir la segunda jornada de C en lugar de la primera, sin cambiar el total de filas | Se avisa que se usa la copia local. El cero se conserva, con sesgo de −2.50 y error absoluto medio de 3.50. |
 | [PL-01](premier.md) | Simular un fallo del catálogo de Premier League y actualizar | Se avisa del respaldo y Reiss Nelson vuelve a aparecer tras la recuperación. |
 | [WEB-01](recorrido.py) | Cambiar a Noche y abrir EN | Persiste el tema y aparece Light para regresar al modo claro. |
+
+## Nueve filas no garantizan nueve partidos
+
+En la [demo de proyecciones](https://caillou77.github.io/CAILLOU77/#analisis), la gráfica usa una muestra local y el detalle carga un JSON. Si se repite la segunda jornada de C en lugar de la primera, el archivo sigue teniendo nueve filas y todas existen en la muestra. Antes, el detalle mostraba dos veces el mismo acierto parcial y perdía el cero: el sesgo pasaba de −2.50 a +1.00 mientras la gráfica no cambiaba.
+
+La [prueba de regresión](test_detalle_nba.py) reproduce esa respuesta en Chromium sin tocar el archivo original. También invierte las filas y simula un HTTP 503 con JSON válido. La [validación](../docs/detalle.js) acepta cualquier orden, pero cada pareja de jugador y jornada debe coincidir exactamente una vez. Si falla la carga o la validación, el detalle avisa que está usando la misma muestra que la gráfica.
+
+Para repetir solo este caso, instala Playwright y Chromium como se indica abajo y ejecuta `python -m unittest -v qa.test_detalle_nba`.
 
 ## Incidencia reproducida · Gráfica de Excel
 
