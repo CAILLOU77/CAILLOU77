@@ -1,48 +1,38 @@
-[![Brandon León · Python, QA y automatización](docs/costa.svg)](https://caillou77.github.io/CAILLOU77/)
+# Brandon León · Python y pruebas de software
 
-**[Visitar el portafolio](https://caillou77.github.io/CAILLOU77/)** &nbsp; · &nbsp; [Panel de soporte](https://caillou77.github.io/CAILLOU77/tickets.html) &nbsp; · &nbsp; [Revisar marcadores](https://caillou77.github.io/CAILLOU77/#marcador)
+[![Portafolio de Brandon León](docs/costa.svg)](https://caillou77.github.io/CAILLOU77/)
 
-Soy Brandon. Busco mi primera oportunidad remota en **pruebas de software o desarrollo con Python**. Me gusta investigar por qué fallan las cosas, desde una tabla que se queda en blanco hasta un partido que desaparece de las estadísticas.
+Busco mi primera oportunidad remota en **QA o desarrollo con Python**. Cuando encuentro un fallo, intento reducirlo a un caso que cualquiera pueda repetir. Después escribo una prueba para que no vuelva a pasar.
 
-[![Inventario Bahía · Python, SQLite y Excel](perfil/bahia.svg)](https://caillou77.github.io/CAILLOU77/bahia/)
+[Portafolio interactivo](https://caillou77.github.io/CAILLOU77/) · [Laboratorio de QA](qa/README.md) · [Pruebas de la web](https://github.com/CAILLOU77/CAILLOU77/actions/workflows/portafolio.yml) · [English](https://caillou77.github.io/CAILLOU77/en.html)
 
-**[La última bolsa de café](https://caillou77.github.io/CAILLOU77/bahia/)**  
-Dos cajas intentan vender la última unidad. Una prueba abre dos conexiones a SQLite y comprueba que solo se registre una venta. En la demo puedes probar el aviso de reposición y descargar los movimientos.
+## Si tienes un minuto
 
-[Código y captura](https://github.com/CAILLOU77/inventario-bahia) · [Reporte de Excel](https://github.com/CAILLOU77/inventario-bahia/raw/refs/heads/main/corte.xlsx) · [Prueba de concurrencia](https://github.com/CAILLOU77/inventario-bahia/blob/main/test_bahia.py)
+Abre la [mesa de ayuda](https://caillou77.github.io/CAILLOU77/tickets.html), elige **Alta** y **En curso** y descarga el CSV. Solo deben aparecer los tickets **4 y 10**. Limpia los filtros: deben volver los doce.
 
-[![Mesa de ayuda · Python, SQLite y Playwright · 24 pruebas](perfil/soporte.svg)](https://caillou77.github.io/CAILLOU77/tickets.html)
+La primera versión dejaba la tabla en blanco después de una búsqueda sin resultados. El panel calculaba las filas antes de restablecer el formulario. Aquí están el [fallo en Chromium](https://github.com/CAILLOU77/mesa-de-ayuda/actions/runs/52451622393), la [corrección](https://github.com/CAILLOU77/mesa-de-ayuda/commit/2e469862b78f2f5ce0cf0a3acd1f46d20cf66847) y las [pruebas de navegador](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py).
 
-**[Descargar solo los tickets que necesitan seguimiento](https://caillou77.github.io/CAILLOU77/tickets.html)**  
-Filtra por prioridad alta y estado «En curso». El archivo CSV debe contener solo los tickets 4 y 10. Una prueba de navegador abre la descarga y comprueba esos identificadores.
+## Proyectos que puedes probar sin instalar nada
 
-[Repositorio](https://github.com/CAILLOU77/mesa-de-ayuda) · [Pruebas de descarga](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py) · [Corrección de filtros](https://github.com/CAILLOU77/mesa-de-ayuda/commit/2e469862b78f2f5ce0cf0a3acd1f46d20cf66847)
+| Demo | Qué comprobar | Código y pruebas |
+| --- | --- | --- |
+| [Inventario Bahía](https://caillou77.github.io/CAILLOU77/bahia/) | Retira tres de ocho bolsas. Después intenta retirar seis: deben quedar cinco. | [SQLite y concurrencia](https://github.com/CAILLOU77/inventario-bahia/blob/main/test_bahia.py) · [Excel](https://github.com/CAILLOU77/inventario-bahia/raw/refs/heads/main/corte.xlsx) |
+| [Mesa de ayuda](https://caillou77.github.io/CAILLOU77/tickets.html) | Filtra la cola y compara las filas visibles con la descarga. | [Python, SQLite y Playwright](https://github.com/CAILLOU77/mesa-de-ayuda) |
+| [Marcador CSV](https://caillou77.github.io/CAILLOU77/#marcador) | Conserva el 0–0 y separa el partido que no tiene resultado. | [Limpieza en Python](https://github.com/CAILLOU77/fanteam-player-lab/tree/main/marcador-csv) · [Caso de QA](qa/marcador-csv.md) |
+| [FanTeam NBA](https://caillou77.github.io/CAILLOU77/#analisis) | Omite el cero de C: el error medio baja de 3.50 a 1 sin mejorar la proyección. | [Consulta SQL](https://github.com/CAILLOU77/Fanteam-nba/blob/main/evaluacion.sql) · [Casos límite](https://github.com/CAILLOU77/Fanteam-nba/blob/main/test_evaluacion.py) |
 
-[![Marcador CSV · Python y datos de partidos](perfil/datos.svg)](https://caillou77.github.io/CAILLOU77/#marcador)
+## Del dato al diagnóstico
 
-**[¿Empate o partido pendiente?](https://caillou77.github.io/CAILLOU77/#marcador)**  
-Un 0–0 se conserva. Si falta un marcador, la fila pasa a revisión. Prueba cuatro decisiones con datos ficticios y compáralas con las reglas del programa.
+- **[Liga MX API](https://github.com/CAILLOU77/ligamx-api)** · Cómo probar respuestas 200 y 404 con datos locales y [calcular la edad antes y después de un cumpleaños](https://github.com/CAILLOU77/ligamx-api/pull/12).
+- **[Survivor Liga MX](https://github.com/CAILLOU77/survivor-ligamx-bot)** · [La prueba de caché](https://github.com/CAILLOU77/survivor-ligamx-bot/blob/main/tests/test_cache_robustez.py) comprueba que reordenar las claves de un diccionario no repita un cálculo.
+- **[Player Lab](https://github.com/CAILLOU77/fanteam-player-lab)** · [De una tabla web a JSON con Playwright](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/scrape-fplcopilot.mjs), sin mezclar sistemas de puntuación distintos.
+- **[FanTeam Season Lab](https://github.com/survivor-ligamx/fanteam-season-lab)** · El comparador abría sin errores, pero solo mostraba 31 de 609 jugadores. [Cómo reproduje el fallo](qa/premier.md) · [Comparar a Haaland y Watkins](https://survivor-ligamx.github.io/fanteam-season-lab/premier-player-lab.html?players=4700673,4700834&gw=1).
 
-[Herramienta en Python](https://github.com/CAILLOU77/fanteam-player-lab/tree/main/marcador-csv) · [Caso de QA](https://github.com/CAILLOU77/CAILLOU77/blob/main/qa/marcador-csv.md) · [Ocho pruebas](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/marcador-csv/test_limpiar.py)
+<details>
+<summary>Colaboración en GitHub</summary>
 
-[![FanTeam NBA · SQL y error absoluto medio](perfil/nba.svg)](https://caillou77.github.io/CAILLOU77/#analisis)
+[Pull Shark ×2](https://github.com/CAILLOU77?achievement=pull-shark&tab=achievements) · [Solicitud integrada](https://github.com/CAILLOU77/survivor-ligamx-bot/pull/26)
 
-**[El cero también cuenta](https://caillou77.github.io/CAILLOU77/#analisis)**  
-Al excluir un cero, el error medio del jugador C baja de 3.50 a 1 punto. El ejemplo interactivo muestra cómo cambió el promedio sin que mejorara la proyección.
+[Pair Extraordinaire](https://github.com/CAILLOU77?achievement=pair-extraordinaire&tab=achievements) · [Contribución en coautoría con Kiro](https://github.com/CAILLOU77/survivor-ligamx-bot/pull/7), un asistente de programación.
 
-[Consulta en SQLite](https://github.com/CAILLOU77/Fanteam-nba/blob/main/evaluacion.sql) · [Casos límite](https://github.com/CAILLOU77/Fanteam-nba/blob/main/test_evaluacion.py)
-
-## Del código a la prueba
-
-[Laboratorio de QA](qa/README.md) · [Pruebas del portafolio](https://github.com/CAILLOU77/CAILLOU77/actions/workflows/portafolio.yml) · [English portfolio](https://caillou77.github.io/CAILLOU77/en.html)
-
-- **[FanTeam Season Lab](https://github.com/survivor-ligamx/fanteam-season-lab)** · El comparador de Premier League abría sin errores, pero solo mostraba 31 de 609 jugadores. [Cómo reproduje el fallo y probé la recuperación](qa/premier.md) · [Comparar a Haaland y Watkins](https://survivor-ligamx.github.io/fanteam-season-lab/premier-player-lab.html?players=4700673,4700834&gw=1).
-- **[Liga MX API](https://github.com/CAILLOU77/ligamx-api)** · [Cómo compruebo la edad de un jugador antes y después de su cumpleaños](https://github.com/CAILLOU77/ligamx-api/pull/12).
-- **[Player Lab](https://github.com/CAILLOU77/fanteam-player-lab)** · [Cómo convierto una tabla web en JSON con Playwright](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/scrape-fplcopilot.mjs).
-- **[Survivor Liga MX](https://github.com/CAILLOU77/survivor-ligamx-bot)** · [Cómo evito repetir cálculos cuando cambia el orden de las claves](https://github.com/CAILLOU77/survivor-ligamx-bot/blob/main/tests/test_cache_robustez.py).
-
-## Insignias de GitHub
-
-[**Pull Shark ×2**](https://github.com/CAILLOU77?achievement=pull-shark&tab=achievements) · GitHub registró mi [16.ª solicitud de cambios integrada](https://github.com/CAILLOU77/survivor-ligamx-bot/pull/26).
-
-[**Pair Extraordinaire**](https://github.com/CAILLOU77?achievement=pair-extraordinaire&tab=achievements) · [Contribución en coautoría con Kiro](https://github.com/CAILLOU77/survivor-ligamx-bot/pull/7), un asistente de programación.
+</details>
