@@ -1,0 +1,10 @@
+#proyectos [hidden]{display:none}
+.routes{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 22px}
+.routes button{font-weight:600;font-size:15px;padding:8px 14px;min-height:40px;background:transparent;color:var(--azul);border:1px solid var(--linea);border-radius:3px}
+.routes button:hover{border-color:var(--azul)}
+.routes button[aria-pressed=true]{background:var(--azul);color:var(--papel);border-color:var(--azul)}
+.presentacion aside p{margin-block:10px}
+.presentacion .links{margin-top:15px}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:4px}
+#proyectos article{scroll-margin-top:20px}
+@media(max-width:600px){.routes{gap:6px}.routes button{font-size:14px;padding:7px 10px}.presentacion .links{align-items:flex-start;flex-direction:column}.presentacion aside{margin-top:18px}.presentacion .links a{font-size:14px}.presentacion .entrada{font-size:30px}}
