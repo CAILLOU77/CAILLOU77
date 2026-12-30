@@ -11,6 +11,11 @@ with sync_playwright() as pw:
         pagina.goto(inicio)
         assert pagina.evaluate("document.documentElement.scrollWidth <= innerWidth"), ancho
         expect(pagina.locator("article")).to_have_count(8)
+        pagina.locator('[data-skill="qa"]').click()
+        expect(pagina.locator('article:visible')).to_have_count(4)
+        expect(pagina.locator('#premier')).to_be_visible()
+        pagina.locator('[data-skill="all"]').click()
+        expect(pagina.locator('article:visible')).to_have_count(8)
         expect(pagina.locator("#premier > a")).to_have_attribute(
             "href", "https://survivor-ligamx.github.io/fanteam-season-lab/premier-player-lab.html?players=4700673,4700834&gw=1"
         )
