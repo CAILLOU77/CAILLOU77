@@ -5,6 +5,8 @@
 | Caso | Pasos | Resultado esperado |
 | --- | --- | --- |
 | [INV-01](https://github.com/CAILLOU77/inventario-bahia/blob/main/prueba_web.py) | Retirar 3 de 8 y luego intentar retirar 6 | Quedan 5. La segunda operación no aparece en Excel. |
+| [INV-02](https://github.com/CAILLOU77/inventario-bahia/blob/main/test_bahia.py) | Sincronizar tres conexiones que intentan retirar una unidad cada una con dos disponibles | Dos salidas de una unidad, un rechazo y saldo cero. |
+| [CSV-02](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/probar-tabla.mjs) | Cargar datos válidos, importar una fila con una columna de menos y recargar la página | El aviso identifica el error y se conserva la tabla anterior. |
 | [CSV-01](marcador-csv.md) | Comparar 0–0 con una fila sin resultado | El empate se conserva y el partido incompleto pasa a revisión. |
 | [SOP-01](../test_portafolio.py) | Alta + En curso, descargar, limpiar | El CSV contiene 4 y 10. Vuelven las 12 filas. |
 | [NBA-01](recorrido.py) | Elegir C y revisar las tres jornadas | Sesgo de −2.50 con una jornada pendiente. |
