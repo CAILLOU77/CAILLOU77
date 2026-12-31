@@ -26,7 +26,7 @@
   <div><p class="entrada">¿Cómo se prueba un fallo que no da error?</p>
   <p>Una página de fútbol abría con normalidad, pero solo mostraba 31 de 609 jugadores. Para reproducirlo busqué a uno que faltaba. Hoy una prueba de Playwright comprueba que el catálogo se recupera si la primera petición falla.</p>
   <div class="links"><a class="boton" href="https://survivor-ligamx.github.io/fanteam-season-lab/premier-player-lab.html?players=4700673,4700834&amp;gw=1">Probar el comparador ↗</a><a href="https://github.com/CAILLOU77/CAILLOU77/blob/main/qa/premier.md" id="evidencia">Leer el caso de QA</a></div></div>
-  <aside><small>Ensenada · México</small><p><b>Busco mi primera oportunidad remota en QA o desarrollo con Python.</b></p><p>Python, SQL, FastAPI y Playwright.</p><a href="#proyectos">Elegir un proyecto ↓</a></aside>
+  <aside><small>Ensenada · México</small><p><b>Busco mi primera oportunidad remota en QA, calidad de datos o desarrollo con Python.</b></p><p>Python, SQL, FastAPI y Playwright.</p><a href="#proyectos">Elegir un proyecto ↓</a></aside>
 </div>
 <section id="proyectos">
 <div class="titulo"><h2>Proyectos</h2><span id="projectCount" aria-live="polite">8 de 8</span></div>
@@ -36,7 +36,7 @@
 <article class="principal" id="bahia" data-tags="python data qa">
 <div><small>01 &nbsp; / &nbsp; Python + SQLite + Excel</small>
 <h3>¿Se puede vender dos veces la última bolsa de café?</h3>
-<p>En Inventario Bahía, dos cajas intentan vender la última unidad. La prueba en Python comprueba que solo se registre una venta y que el saldo quede en cero.</p>
+<p>En Inventario Bahía, dos cajas intentan vender la última unidad. Las <a href="https://github.com/CAILLOU77/inventario-bahia/blob/main/test_bahia.py">pruebas en Python</a> verifican el saldo y cada salida registrada. También simulan tres cajas para dos unidades.</p>
 <p>En la demo, pulsa «Registrar» para retirar tres bolsas. Quedan cinco, justo el mínimo para avisar que toca reponer.</p>
 <div class="links"><a class="boton" href="bahia/">Probar inventario</a><a href="https://github.com/CAILLOU77/inventario-bahia">Código y Excel ↗</a></div></div>
 <a href="bahia/"><img src="bahia.svg" alt="Café de olla, de ocho bolsas a cinco"></a></article>
@@ -84,7 +84,7 @@
 <div id="detalleNBA" aria-live="polite"></div>
 </div></article>
 <article class="breve" data-tags="python sports"><small>05</small><h3>Liga MX API</h3><p>Cómo probar con FastAPI que un equipo válido devuelve sus datos y uno inexistente devuelve un 404.</p><a href="https://github.com/CAILLOU77/ligamx-api">Ver la API ↗</a></article>
-<article class="breve" data-tags="qa sports data"><small>06</small><h3>Player Lab</h3><p>Una tabla en JavaScript para comparar proyecciones de fútbol sin mezclar sistemas de puntuación.</p><a href="https://github.com/CAILLOU77/fanteam-player-lab">Ver el ejemplo ↗</a></article>
+<article class="breve" data-tags="qa sports data"><small>06</small><h3>Player Lab</h3><p>¿Qué pasa si la última fila de un CSV pierde una columna? La tabla rechaza la importación y conserva los datos anteriores incluso al recargar.</p><a href="https://github.com/CAILLOU77/fanteam-player-lab">Reproducir el caso ↗</a></article>
 <article class="breve" data-tags="python sports"><small>07</small><h3>Survivor Liga MX</h3><p>Cómo evitar repetir un cálculo en Python cuando lo único que cambia es el orden de las claves de un diccionario.</p><a href="https://github.com/CAILLOU77/survivor-ligamx-bot">Ver la prueba ↗</a></article>
 <article class="breve" id="premier" data-tags="qa sports"><small>08</small><h3>FanTeam Season Lab</h3><p>El comparador de Premier League abría con 31 de 609 jugadores. La <a href="https://github.com/CAILLOU77/CAILLOU77/blob/main/qa/premier.md">prueba de recuperación</a> busca a un jugador que faltaba.</p><a href="https://survivor-ligamx.github.io/fanteam-season-lab/premier-player-lab.html?players=4700673,4700834&amp;gw=1">Comparar a Haaland y Watkins ↗</a></article>
 </section>
