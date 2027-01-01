@@ -4,9 +4,13 @@
 
 Busco mi primera oportunidad remota en **desarrollo con Python, automatización de pruebas o calidad de datos**. Trabajo con Python, FastAPI, SQL y Playwright. En mis proyectos compruebo que lo que muestra la pantalla coincida con lo que se guarda y se exporta.
 
-[Portafolio interactivo](https://caillou77.github.io/CAILLOU77/) · [Laboratorio de QA](qa/README.md) · [Pruebas de la web](https://github.com/CAILLOU77/CAILLOU77/actions/workflows/portafolio.yml) · [English](https://caillou77.github.io/CAILLOU77/en.html)
+[Portafolio interactivo](https://caillou77.github.io/CAILLOU77/) · [Laboratorio de QA](qa/README.md) · [English](https://caillou77.github.io/CAILLOU77/en.html)
+
+[![Pruebas del portafolio en Chromium](https://github.com/CAILLOU77/CAILLOU77/actions/workflows/portafolio.yml/badge.svg?branch=main)](https://github.com/CAILLOU77/CAILLOU77/actions/workflows/portafolio.yml)
 
 ## Proyecto destacado · [Liga MX API](https://github.com/CAILLOU77/ligamx-api)
+
+[![Pruebas de la API](https://github.com/CAILLOU77/ligamx-api/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/CAILLOU77/ligamx-api/actions/workflows/tests.yml) [![Integridad de la sincronización en PostgreSQL](https://github.com/CAILLOU77/ligamx-api/actions/workflows/postgres.yml/badge.svg?branch=main)](https://github.com/CAILLOU77/ligamx-api/actions/workflows/postgres.yml) [![Pruebas sin conexión](https://github.com/CAILLOU77/ligamx-api/actions/workflows/sintetico.yml/badge.svg?branch=main)](https://github.com/CAILLOU77/ligamx-api/actions/workflows/sintetico.yml) [![Instalación en Linux, macOS y Windows](https://github.com/CAILLOU77/ligamx-api/actions/workflows/instalacion.yml/badge.svg?branch=main)](https://github.com/CAILLOU77/ligamx-api/actions/workflows/instalacion.yml) [![Verificación de la guía rápida](https://github.com/CAILLOU77/ligamx-api/actions/workflows/guia.yml/badge.svg?branch=main)](https://github.com/CAILLOU77/ligamx-api/actions/workflows/guia.yml)
 
 Soy el mantenedor principal de esta API de fútbol mexicano. Con Python y FastAPI reúne resultados, clasificaciones y estadísticas. Incluye una [demo con datos ficticios](https://github.com/CAILLOU77/ligamx-api/blob/v1.0.0/docs/MODO_SINTETICO.md) que funciona sin claves y sin conexión después de instalar las dependencias.
 
@@ -18,6 +22,8 @@ Soy el mantenedor principal de esta API de fútbol mexicano. Con Python y FastAP
 - [Instalación verificada en Linux, macOS y Windows](https://github.com/CAILLOU77/ligamx-api/actions/runs/53078218136) y [pruebas sin conexión en Linux](https://github.com/CAILLOU77/ligamx-api/actions/runs/53078218096).
 
 ## Mesa de ayuda · Prueba desde el navegador
+
+[![Pruebas de la mesa de ayuda en Python y Chromium](https://github.com/CAILLOU77/mesa-de-ayuda/actions/workflows/pruebas.yml/badge.svg?branch=main)](https://github.com/CAILLOU77/mesa-de-ayuda/actions/workflows/pruebas.yml)
 
 Abre la [mesa de ayuda](https://caillou77.github.io/CAILLOU77/tickets.html), elige **Alta** y **En curso** y descarga la selección. El CSV debe contener solo los tickets **4 y 10**. [Ver la prueba automatizada](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py).
 
@@ -52,8 +58,10 @@ El panel calculaba las filas antes de restablecer el formulario. Aquí están el
 <details>
 <summary>Colaboración en GitHub</summary>
 
-[Pull Shark ×2](https://github.com/CAILLOU77?achievement=pull-shark&tab=achievements) · [Solicitud integrada](https://github.com/CAILLOU77/survivor-ligamx-bot/pull/26)
+[Pull Shark](https://github.com/CAILLOU77?achievement=pull-shark&tab=achievements) · [Solicitud integrada](https://github.com/CAILLOU77/survivor-ligamx-bot/pull/26)
 
 [Pair Extraordinaire](https://github.com/CAILLOU77?achievement=pair-extraordinaire&tab=achievements) · [Contribución en coautoría con Kiro](https://github.com/CAILLOU77/survivor-ligamx-bot/pull/7), un asistente de programación.
+
+[Ver todos mis logros y niveles en GitHub](https://github.com/CAILLOU77?tab=achievements)
 
 </details>
