@@ -1,12 +1,31 @@
-# Brandon León · QA y desarrollo con Python
+# Brandon León | Python Developer · QA Automation · Data Quality
 
 [![Portafolio de Brandon León](docs/costa.svg)](https://caillou77.github.io/CAILLOU77/)
 
-Busco mi primera oportunidad remota en **QA, calidad de datos o desarrollo con Python**. Trabajo con Python, SQL y Playwright. Pruebo que los datos que ves en pantalla coincidan con los que se guardan y se exportan.
-
-**Prueba rápida en el navegador.** Abre la [mesa de ayuda](https://caillou77.github.io/CAILLOU77/tickets.html), elige **Alta** y **En curso** y descarga la selección. El CSV debe contener solo los tickets **4 y 10**. [Ver la prueba automatizada](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py).
+Busco mi primera oportunidad remota en **desarrollo con Python, automatización de pruebas o calidad de datos**. Trabajo con Python, FastAPI, SQL y Playwright. En mis proyectos compruebo que lo que muestra la pantalla coincida con lo que se guarda y se exporta.
 
 [Portafolio interactivo](https://caillou77.github.io/CAILLOU77/) · [Laboratorio de QA](qa/README.md) · [Pruebas de la web](https://github.com/CAILLOU77/CAILLOU77/actions/workflows/portafolio.yml) · [English](https://caillou77.github.io/CAILLOU77/en.html)
+
+## Proyecto destacado · [Liga MX API](https://github.com/CAILLOU77/ligamx-api)
+
+Soy el mantenedor principal de esta API de fútbol mexicano. Con Python y FastAPI reúne resultados, clasificaciones y estadísticas. Incluye una [demo con datos ficticios](https://github.com/CAILLOU77/ligamx-api/blob/v1.0.0/docs/MODO_SINTETICO.md) que funciona sin claves y sin conexión después de instalar las dependencias.
+
+**¿Cómo se distingue un empate 0–0 de un partido pendiente?** En el [caso de prueba con SQL](https://github.com/CAILLOU77/ligamx-api/blob/v1.0.0/docs/etapa-3/SQL-Y-SURVIVOR.md), una consulta independiente permite comprobar que el empate suma un punto a cada equipo y el partido pendiente queda fuera de la tabla.
+
+### [Versión 1.0.0](https://github.com/CAILLOU77/ligamx-api/releases/tag/v1.0.0) · Resultados en GitHub Actions
+
+- [**612 pruebas aprobadas y 87.13 % de cobertura**](https://github.com/CAILLOU77/ligamx-api/actions/runs/53078218112) en el flujo principal, con 25 pruebas omitidas. [PostgreSQL se valida por separado](https://github.com/CAILLOU77/ligamx-api/actions/runs/53078218075).
+- [Instalación verificada en Linux, macOS y Windows](https://github.com/CAILLOU77/ligamx-api/actions/runs/53078218136) y [pruebas sin conexión en Linux](https://github.com/CAILLOU77/ligamx-api/actions/runs/53078218096).
+
+## Mesa de ayuda · Prueba desde el navegador
+
+Abre la [mesa de ayuda](https://caillou77.github.io/CAILLOU77/tickets.html), elige **Alta** y **En curso** y descarga la selección. El CSV debe contener solo los tickets **4 y 10**. [Ver la prueba automatizada](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py).
+
+### Del fallo a la prueba de regresión
+
+En la mesa de ayuda, una búsqueda sin coincidencias dejaba la tabla vacía incluso al limpiar los filtros. El resultado esperado era recuperar los doce tickets.
+
+El panel calculaba las filas antes de restablecer el formulario. Aquí están el [fallo en Chromium](https://github.com/CAILLOU77/mesa-de-ayuda/actions/runs/52451622393), la [corrección](https://github.com/CAILLOU77/mesa-de-ayuda/commit/2e469862b78f2f5ce0cf0a3acd1f46d20cf66847) y las [pruebas de navegador](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py).
 
 ## Otros tres casos para explorar
 
@@ -15,12 +34,6 @@ Busco mi primera oportunidad remota en **QA, calidad de datos o desarrollo con P
 | **Pruebas web** | [Compara dos delanteros de la Premier](https://survivor-ligamx.github.io/fanteam-season-lab/premier-player-lab.html?players=4700673,4700834&gw=1) y busca a Reiss Nelson. | [Cómo detectar que faltan 578 jugadores aunque la página cargue](qa/premier.md) |
 | **Integridad de datos** | [Inventario Bahía](https://caillou77.github.io/CAILLOU77/bahia/): intenta retirar más bolsas de las disponibles. | [Dos ventas simultáneas y una sola unidad](https://github.com/CAILLOU77/inventario-bahia/blob/main/test_bahia.py) |
 | **Validación de archivos** | [Player Lab](https://github.com/CAILLOU77/fanteam-player-lab#reproducir-los-casos-de-importación) · Intenta importar una fila a la que le falta una columna. La tabla anterior debe seguir disponible. | [Pruebas de importación y persistencia](https://github.com/CAILLOU77/fanteam-player-lab/blob/main/probar-tabla.mjs) |
-
-### Del fallo a la prueba de regresión
-
-En la mesa de ayuda, una búsqueda sin coincidencias dejaba la tabla vacía incluso al limpiar los filtros. El resultado esperado era recuperar los doce tickets.
-
-El panel calculaba las filas antes de restablecer el formulario. Aquí están el [fallo en Chromium](https://github.com/CAILLOU77/mesa-de-ayuda/actions/runs/52451622393), la [corrección](https://github.com/CAILLOU77/mesa-de-ayuda/commit/2e469862b78f2f5ce0cf0a3acd1f46d20cf66847) y las [pruebas de navegador](https://github.com/CAILLOU77/mesa-de-ayuda/blob/main/web/pruebas.py).
 
 ## Dos ejercicios de calidad de datos
 
